@@ -1,6 +1,6 @@
 # Seneca College
 
-This folder contains my academic work from the **Master of Artificial Intelligence – Design and Development** program at Seneca College.
+This folder contains my academic work from the **Master of Artificial Intelligence - Design and Development** program at Seneca College.
 
 The coursework focuses on applying artificial intelligence and machine learning techniques to practical problems, including prediction, classification, and clustering.
 
