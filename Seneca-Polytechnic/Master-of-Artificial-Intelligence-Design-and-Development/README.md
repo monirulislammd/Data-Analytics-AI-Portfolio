@@ -33,7 +33,7 @@ This folder presents selected assignments, practical exercises, and projects fro
 
 Currently featured courses:
 
-- **Data Science**
+- **Machine Learning**
 - **Data Science for AI**
 
 Additional coursework and projects will be added as I progress through the program.
